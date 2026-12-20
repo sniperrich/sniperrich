@@ -23,14 +23,14 @@
 
 ---
 
-### 👨‍💻 About Me
+###  About Me
 
-- 🔍 Interested in **backend development**, **reverse engineering**, and understanding how software works under the hood.
-- 🧩 Creating **Minecraft mods**, small utilities, and personal applications.
-- ⚙️ Enjoy working with **automation**, **system design**, and **data processing**.
-- 💡 I care about **why it works**, not just **whether it works**.
+-  Interested in **backend development**, **reverse engineering**, and understanding how software works under the hood.
+-  Creating **Minecraft mods**, small utilities, and personal applications.
+-  Enjoy working with **automation**, **system design**, and **data processing**.
+-  I care about **why it works**, not just **whether it works**.
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
 **Languages**
 
@@ -56,7 +56,7 @@
   <img src="https://img.shields.io/badge/Quant%20Trading-475569?style=flat-square&logoColor=white" alt="Quant Trading" />
 </p>
 
-### 📊 GitHub at a Glance
+###  GitHub at a Glance
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=sniperrich&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9&ring_color=58A6FF" alt="Eros' GitHub statistics" />
@@ -67,18 +67,8 @@
   <img width="65%" src="https://streak-stats.demolab.com/?user=sniperrich&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=79C0FF&currStreakLabel=79C0FF" alt="GitHub contribution streak" />
 </div>
 
-### 📈 Activity
 
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sniperrich&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=79C0FF&area=true&area_color=1F6FEB&hide_border=true&radius=8" alt="GitHub contribution activity over time" />
-</div>
 
-### ✨ Selected Repositories
-
-<div align="center">
-  <a href="https://github.com/sniperrich/RecafMCP"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sniperrich&repo=RecafMCP&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9" alt="RecafMCP repository" /></a>
-  <a href="https://github.com/sniperrich/AstaSense"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sniperrich&repo=AstaSense&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9" alt="AstaSense repository" /></a>
-</div>
 
 ---
 
