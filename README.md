@@ -73,8 +73,5 @@
 ---
 
 <div align="center">
-  <sub>"I am usually more interested in why it works than whether it works."</sub>
-  <br />
-  <br />
-  <strong>Build it! ⚡</strong>
+  <strong>Contact:richnbnb@gmail.com/3259379048@qq.com</strong>
 </div>
